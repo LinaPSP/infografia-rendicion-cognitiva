@@ -32,6 +32,10 @@ El documento de justificación (PDF, una página) se distribuye como *release as
 
 https://github.com/LinaPSP/infografia-rendicion-cognitiva/releases/download/v1.0/justificacion-de-la-infografia-interactiva.pdf
 
+## Licencia
+
+Código bajo [MIT](LICENSE). Las tipografías incluidas conservan sus propias licencias.
+
 ---
 
 <sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
